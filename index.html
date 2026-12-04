@@ -79,6 +79,13 @@
   .wip h3{font-size:1.2rem;margin:.3rem 0 .4rem}
   .wip p{color:var(--dim);font-size:.98rem}
 
+  /* PRIVATE REPOS */
+  .priv{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+  .priv li{background:var(--surface);border:1px solid var(--rule);border-left:3px solid var(--brass);padding:1.4rem}
+  .priv h3{font-family:var(--sans);font-size:1.05rem;font-weight:600;margin:.3rem 0 .4rem;word-break:break-word}
+  .priv p{color:var(--dim);font-size:.98rem}
+  .note{margin-top:1.25rem;font-family:var(--sans);font-size:.9rem;color:var(--dim)}
+
   /* CONTACT */
   .links{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;list-style:none}
   .links a{display:block;padding:1.1rem 1.2rem;background:var(--surface);border:1px solid var(--rule);text-decoration:none;color:var(--ink)}
@@ -93,7 +100,7 @@
   @media (max-width:820px){
     .project{grid-template-columns:1fr;gap:1.5rem}
     figure{max-width:100%}
-    .lanes,.wip{grid-template-columns:1fr;gap:1.25rem}
+    .lanes,.wip,.priv{grid-template-columns:1fr;gap:1.25rem}
     .links{grid-template-columns:1fr 1fr}
     .intro{padding-top:3rem}
   }
@@ -112,6 +119,7 @@
     <ul>
       <li><a class="link" href="#about">About</a></li>
       <li><a class="link" href="#projects">Projects</a></li>
+      <li><a class="link" href="#private">Private repos</a></li>
       <li><a class="link" href="#lab">In the lab</a></li>
       <li><a class="link" href="#contact">Contact</a></li>
       <li><a class="link gh" href="https://github.com/yotta-prime">GitHub ↗</a></li>
@@ -121,11 +129,11 @@
 
 <header class="intro" id="top">
   <div class="wrap" id="about">
-    <div class="eyebrow">Engineer · builder · producer</div>
+    <div class="eyebrow">Engineer · builder · composer</div>
     <h1>Dave B</h1>
     <p class="tag">Signal, Pattern, Process</p>
     <p class="lede">I'm based in Ireland. I lead <strong>automation and digital delivery</strong> on capital projects in regulated industry, and I build <strong>AI workflow tools</strong> on the side.</p>
-    <p class="lede">After hours I design sounds and compose soundscapes. Same instinct both ways: find the signal, spot the pattern, make the process run itself.</p>
+    <p class="lede">After hours I'm an environmental, film and ambient composer, and I design the sounds I score with. Same instinct both ways: find the signal, spot the pattern, make the process run itself.</p>
     <div class="lanes">
       <div class="lane"><h3>Signal</h3><p>Industrial automation, data and the systems that keep plants honest.</p></div>
       <div class="lane"><h3>Pattern</h3><p>AI agents, LangChain experiments and generative music algorithms.</p></div>
@@ -197,12 +205,25 @@
   </div>
 </section>
 
+<section id="private">
+  <div class="wrap">
+    <div class="eyebrow">Private repos</div>
+    <h2>Also on GitHub, by invitation</h2>
+    <ul class="priv">
+      <li><div class="meta">Python · LangGraph · GxP · Private</div><h3>ai-workflow-manager</h3><p>The Project Chronicle application itself: an AI workflow manager for regulated environments, with LangGraph orchestration and Part 11 audit trails. Currently under independent audit.</p></li>
+      <li><div class="meta">Python · Docker · Private</div><h3>ypq_stron</h3><p>A personal quant research lab: backtest strategies on daily prices, then run them forward on simulated money. Self-hosted on a Synology NAS.</p></li>
+      <li><div class="meta">Jupyter · Private</div><h3>langchain-labs</h3><p>The runnable <em>Learning LangChain</em> edition described above.</p></li>
+    </ul>
+    <p class="note">These repos are private. Access is by invitation; <a href="#contact">get in touch</a> if you'd like a look.</p>
+  </div>
+</section>
+
 <section id="lab">
   <div class="wrap">
     <div class="eyebrow">In the lab</div>
     <h2>Work in progress</h2>
     <div class="wip">
-      <article><div class="meta">In progress</div><h3>Grid Theory</h3><p>A theory and set of algorithms for techno rhythm and sound, with a pattern generator that exports MIDI.</p></article>
+      <article><div class="meta">In progress</div><h3>Grid Theory</h3><p>A theory and set of algorithms for rhythm, pulse and texture in ambient and film scoring, with a pattern generator that exports MIDI.</p></article>
       <article><div class="meta">In progress</div><h3>Wavetable Builder</h3><p>A Jupyter notebook for designing and rendering synth wavetables.</p></article>
       <article><div class="meta">In progress</div><h3>Cyberdeck</h3><p>A small handheld build with a satellite receiver, a clock/alarm and a light.</p></article>
     </div>
